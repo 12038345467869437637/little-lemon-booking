@@ -1,0 +1,16 @@
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  gap: 10px;
+}
+
+.table-selector button {
+  margin: 5px;
+  padding: 8px 12px;
+}
+
+.table-selector .selected {
+  background-color: green;
+  color: white;
+}
